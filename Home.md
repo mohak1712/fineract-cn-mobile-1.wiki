@@ -4,11 +4,11 @@
 ## About Mifos
 Mifos is an extended platform for delivering the complete range of financial services needed for an effective financial inclusion solution.
 
-**The Mission** - To speed the elimination of poverty by coordinating a global community that builds, supports, and uses Mifos X, a free and open source platform that enables financial service providers to more effectively and efficiently deliver responsible financial services to the  world’s 2 billion poor and unbanked.
+**The Mission** - To speed the elimination of poverty by coordinating a global community that builds, supports, and uses Mifos X, a free and open source platform that enables financial service providers to more effectively and efficiently deliver responsible financial services to the world’s 2 billion poor and unbanked.
 
 ## GSoC Project
 
-During the GSoC, I worked on [Fineract CN Mobile 2.0](https://github.com/apache/fineract-cn-mobile) which is a step closer to  Mifos' aim of speeding the elimination of poverty by enabling financial service providers to deliver responsible financial services to the poor and unbanked.The application allows the staff to go directly into the field to connect to the client thereby reducing the cost of operations by enabling organizations to go paperless and be more efficient.
+During the GSoC, I worked on [Fineract CN Mobile 2.0](https://github.com/apache/fineract-cn-mobile) which is a step closer to  Mifos aim of speeding the elimination of poverty by enabling financial service providers to deliver responsible financial services to the poor and unbanked.The application allows the staff to go directly into the field to connect to the client thereby reducing the cost of operations by enabling organizations to go paperless and be more efficient.
 
 *I would like to thank [Edward Cable](https://medium.com/@edcable) , [Rajan Maurya](https://medium.com/@therajanmaurya) for their guidance throughout the GSoC period*
 
