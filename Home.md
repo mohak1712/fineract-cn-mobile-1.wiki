@@ -18,54 +18,65 @@ The following goals were achieved by me during GSoC 18:
 - Added fake database layer:
   - Since the server was not working I added a fake database layer in the application while servers all the network requests made in the application.
   - Added json files for all the responses used in the application.
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/1) of the work
 
 
 - Search Customer
-  - Ability to search customer
+  - Ability to search customer## 
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/12) of the work
 
 
-  - Search Identification
-    - Ability to search identification cards
+- Search Identification
+  - Ability to search identification cards
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/13) of the work
 
 
 - Review Screens
-    - Adding a review screen to all the entry components of the application allowing the user to review their submission   
+  - Adding a review screen to all the entry components of the application allowing the user to review their submission
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/6) of the work   
 
 
 - Image Compression
-    - Compressing images (identification cards) before upload
+  - Compressing images (identification cards) before upload
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/11) of the work   
 
 
 - Ledgers
-    - Listing all the Ledgers
-    - Ability to search them based them on an identifier
+  - Listing all the Ledgers
+  - Ability to search them based them on an identifier
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/15) of the work   
 
 
 - Tellers
-    - Listing all the Tellers
-    - Ability to search them based on an identifier    
+  - Listing all the Tellers
+  - Ability to search them based on an identifier    
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/14) of the work   
 
 
 - Accounts
-    - Listing all the Accounts
-    - Ability to search them based on an identifier  
+  - Listing all the Accounts
+  - Ability to search them based on an identifier  
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/15) of the work   
 
 
 - Products
-    - Listing all the Products
-    - Ability to search them based on an identifier  
+  - Listing all the Products
+  - Ability to search them based on an identifier  
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/17) of the work   
 
 
 - Payroll
-    - Support for viewing customer payroll
-    - Ability to edit payroll  
+  - Support for viewing customer payroll
+  - Ability to edit payroll  
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/19) of the work   
 
 
 - Unit Test
-    - Writing test for work done
+  - Writing test for work done
+  - [Pull Request](https://github.com/apache/fineract-cn-mobile/pull/21) of the work   
 
 
-### Commits & PR
+### All Commits & PR
   - [Commits](https://github.com/apache/fineract-cn-mobile/commits?author=mohak1712)
   - [Pull Requests](https://github.com/apache/fineract-cn-mobile/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Amohak1712+)
 
