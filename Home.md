@@ -60,6 +60,11 @@ The following goals were achieved by me during GSoC 18:
     - Support for viewing customer payroll
     - Ability to edit payroll  
 
+
+- Unit Test
+    - Writing test for work done
+
+
 ### Commits & PR
   - [Commits](https://github.com/apache/fineract-cn-mobile/commits?author=mohak1712)
   - [Pull Requests](https://github.com/apache/fineract-cn-mobile/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Amohak1712+)
